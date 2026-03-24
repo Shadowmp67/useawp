@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Sets | Quizlet</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" type="image/x-icon" href="https://quizlet.com/favicon.ico">
+    <meta content="light dark" name="color-scheme">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background-color: rgb(15, 25, 18);
+      }
+
+      nav {
+        position: fixed;
+        top: 5px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 85vw;
+        height: 48px;
+        background-color: rgb(25, 40, 32);
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 0 25px;
+        border-radius: 15px;
+        border: 1px solid rgb(70, 120, 85);
+        z-index: 9999;
+      }
+
+      .navlink img {
+        height: 35px;
+      }
+
+      #awp {
+        height: 32px;
+        transition: all 0.2s ease-in-out;
+      }
+
+      #awp:hover {
+        rotate: -10deg;
+        cursor: pointer;
+      }
+
+      .right-container {
+        margin-left: auto;
+        display: flex;
+        gap: 35px;
+      }
+
+      #iframe-wrapper {
+        position: fixed;
+        top: 65px;
+        left: 0;
+        right: 0;
+        bottom: 0;
+      }
+
+      iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+    </style>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-2232JQ1RC7');
+    </script>
+  </head>
+  <body>
+    <nav>
+      <a class="navlink" href="#" onclick="navigate('/pages/home.html'); return false;">
+        <img id="awp" src="assets/img/awplogo.png">
+      </a>
+      <div class="right-container">
+        <a class="navlink" href="#" onclick="navigate('/pages/flashcards.html'); return false;">
+          <img src="assets/img/g.svg">
+        </a>
+        <a class="navlink" href="#" onclick="navigate('/pages/tools.html'); return false;">
+          <img src="assets/img/t.svg">
+        </a>
+        <a class="navlink" href="#" onclick="navigate('/pages/media.html'); return false;">
+          <img src="assets/img/m.svg">
+        </a>
+        <a class="navlink" href="#" onclick="navigate('/pages/music.html'); return false;">
+          <img src="assets/img/mus.svg">
+        </a>
+        <a class="navlink" href="#" onclick="navigate('/pages/library.html'); return false;">
+          <img src="assets/img/l.svg">
+        </a>
+        <a class="navlink" href="#" onclick="navigate('/pages/ai.html'); return false;">
+          <img src="assets/img/ai.svg">
+        </a>
+        <a class="navlink" href="#" onclick="navigate('/pages/settings.html'); return false;">
+          <img src="assets/img/s.svg">
+        </a>
+        <a class="navlink" href="#" onclick="navigate('/pages/extra.html'); return false;">
+          <img src="assets/img/e.svg">
+        </a>
+        <a class="navlink" href="#" onclick="navigate('/pages/account.html'); return false;">
+          <img src="assets/img/a.svg">
+        </a>
+      </div>
+    </nav>
+    <div id="iframe-wrapper">
+      <iframe id="main-frame" src="/pages/home.html"></iframe>
+    </div>
+    <script>
+      function navigate(url) {
+        document.getElementById('main-frame').src = url;
+      }
+
+      window.addEventListener('beforeunload', function(e) {
+        e.preventDefault();
+        e.returnValue = '';
+      });
+    </script>
+    <script src="assets/js/setup.js"></script>
+    <script src="assets/js/tabcloak.js"></script>
+  
+</body></html>
